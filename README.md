@@ -11,7 +11,7 @@ These steps assume you already have a WebPlatform project and you want to add Go
 
 ```
 import "Apm";
-Apm.importFile("Alusus/GoogleTagManager");
+Apm.importPackage("Alusus/GoogleTagManager@0.3");
 ```
 
 * Add other dependencies if they aren't already added in your project either directly or indirectly.

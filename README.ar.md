@@ -13,14 +13,14 @@
 
 ```
 اشمل "مـحا"؛
-مـحا.اشمل_ملف("Alusus/GoogleTagManager"، "مـدير_علامات_جوجل.أسس")؛
+مـحا.اشمل_حزمة("Alusus/GoogleTagManager@0.3"، "مـدير_علامات_جوجل.أسس")؛
 ```
 
 </div>
 
 ```
 import "Apm";
-Apm.importFile("Alusus/GoogleTagManager");
+Apm.importPackage("Alusus/GoogleTagManager@0.3");
 ```
 
 * أضف الاعتمادات الأخرى إذا لم يتم إضافتها بالفعل في مشروعك إما مباشرةً أو غير مباشرة. بالإضافة إلى

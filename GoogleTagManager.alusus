@@ -18,7 +18,7 @@
  */
 
 module GoogleTagManager {
-    @assetsRoute["/gtagmanager/"] def assetsRoute: ("$Assets/", "GtagManagerAssets/");
+    @WebPlatform.assetsRoute["/gtagmanager/"] def assetsRoute: ("$Assets/", "GtagManagerAssets/");
 
     function initializeFrontend(id: CharsPtr): Srl.SrdRef[Promises.Promise[Int]] {
         return loadJsScript(String.format("https://www.googletagmanager.com/gtag/js?id=%s", id))

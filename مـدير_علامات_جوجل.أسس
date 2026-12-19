@@ -17,9 +17,9 @@
 
 اشمل "GoogleTagManager"؛
 
-عرف مـدير_علامات_جوجل: لقب GoogleTagManager؛
+ترجمة ar مـدير_علامات_جوجل: GoogleTagManager؛
 @دمج وحدة مـدير_علامات_جوجل {
-    عرف هيئ_الواجهة: لقب initializeFrontend؛
-    عرف ادفع_حدثا: لقب pushEvent؛
-    عرف ادفع_حدث_إحالة: لقب pushConversionEvent؛
+    ترجمة ar هيئ_الواجهة: initializeFrontend؛
+    ترجمة ar ادفع_حدثا: pushEvent؛
+    ترجمة ar ادفع_حدث_إحالة: pushConversionEvent؛
 }
